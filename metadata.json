@@ -1,0 +1,6 @@
+{
+  "name": "MADE FOR HER",
+  "description": "An elegant, minimalist jewellery catalog app built with a luxury purple palette for showcasing and managing products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

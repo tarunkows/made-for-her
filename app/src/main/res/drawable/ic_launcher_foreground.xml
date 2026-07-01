@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:translateX="30" android:translateY="30">
+        <!-- Elegant multi-faceted luxury diamond / jewel in solid gold & sparkles -->
+        <!-- Center Gemstone -->
+        <path
+            android:fillColor="#FFD700"
+            android:pathData="M24,4 L36,16 L44,16 L24,44 L4,16 L12,16 Z" />
+        <!-- Top center facet -->
+        <path
+            android:fillColor="#FFE875"
+            android:pathData="M24,4 L32,16 L16,16 Z" />
+        <!-- Lower right main facet -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M24,16 L32,16 L24,44 Z" />
+        <!-- Lower left main facet -->
+        <path
+            android:fillColor="#E6C200"
+            android:pathData="M16,16 L24,16 L24,44 Z" />
+        <!-- Lower outer right facet -->
+        <path
+            android:fillColor="#FFF6C2"
+            android:pathData="M32,16 L36,16 L24,44 Z" />
+        <!-- Lower outer left facet -->
+        <path
+            android:fillColor="#D4AF37"
+            android:pathData="M12,16 L16,16 L24,44 Z" />
+        <!-- Sparkle Star 1 -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M40,2 L41,5 L44,6 L41,7 L40,10 L39,7 L36,6 L39,5 Z" />
+    </group>
+</vector>
